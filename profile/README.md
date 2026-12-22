@@ -4,7 +4,7 @@
 
 # Tinta Violeta
 
-Somos una organización feminista autónoma, constituida en 2012 como asociación civil sin fines de lucro, con sede principal en Caracas, Venezuela.
+Somos una organización feminista autónoma, constituida en 2012 como asociación civil sin fines de lucro, con sedes en España y Venezuela.
 
 Investigamos, formamos, acompañamos y defendemos los derechos humanos de las mujeres, las niñas, niños y adolescentes y las personas LGBTIQ+.
 
@@ -24,4 +24,4 @@ Este es el espacio donde Tinta Violeta guarda y mantiene el código de sus herra
 
 ---
 
-*Tinta Violeta is an autonomous feminist non-profit based in Caracas, Venezuela, defending the human rights of women, children, adolescents and LGBTIQ+ people. This is where we keep the code of our digital tools.*
+*Tinta Violeta is an autonomous feminist non-profit based in Spain and Venezuela, defending the human rights of women, children, adolescents and LGBTIQ+ people. This is where we keep the code of our digital tools.*
